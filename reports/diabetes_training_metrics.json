@@ -1,0 +1,26 @@
+{
+  "logistic_regression": {
+    "best_params": {
+      "C": 0.1
+    },
+    "cv_roc_auc": 0.8443
+  },
+  "random_forest": {
+    "best_params": {
+      "max_depth": 3,
+      "min_samples_leaf": 4,
+      "n_estimators": 200
+    },
+    "cv_roc_auc": 0.8398
+  },
+  "xgboost": {
+    "best_params": {
+      "learning_rate": 0.05,
+      "max_depth": 2,
+      "n_estimators": 100
+    },
+    "cv_roc_auc": 0.8301
+  },
+  "selected_model": "logistic_regression",
+  "selected_cv_roc_auc": 0.8443
+}
