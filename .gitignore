@@ -1,0 +1,16 @@
+venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.DS_Store
+.vscode/
+data/raw/*.csv
+
+# NOTE: models/*.joblib and data/processed/*.csv are intentionally NOT ignored.
+# They're small (<1MB total) and committing them means a fresh clone (or Streamlit
+# Community Cloud) can serve predictions immediately without re-running the training
+# pipeline. Re-run scripts/run_pipeline.sh any time you want to retrain from scratch.
+
